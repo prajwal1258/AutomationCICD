@@ -15,7 +15,7 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 import pnbacademy.pageobjects.LandingPage;
 
 public class StandAloneTest {
-
+	//New comments are added here
 	public static void main(String[] args) throws InterruptedException{
 		// TODO Auto-generated method stub
 		String productName="ZARA COAT 3";
